@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Crown, Medal, RefreshCw, Sparkles, Trophy } from 'lucide-react'
+import { Crown, RefreshCw, Sparkles, Trophy } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import type { Lang } from '../lib/modules'
 
