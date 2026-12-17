@@ -35,7 +35,7 @@ begin
     raise exception 'Active employee access required' using errcode = '42501';
   end if;
 
-  if p_period not in ('today', 'week', 'month') then
+  if p_period is null or p_period not in ('today', 'week', 'month') then
     raise exception 'Unsupported championship period' using errcode = '22023';
   end if;
 
